@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة الحجوزات — فندق مِراس النيل</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+</head>
+<body style="visibility:hidden">
+<div class="app">
+  <aside class="side">
+    <div class="side__brand">
+      <span class="side__mark" aria-hidden="true">م</span>
+      <span><b>فندق مِراس النيل</b><small>لوحة الحجوزات — ديمو</small></span>
+    </div>
+    <a href="#overview" data-view="overview">نظرة عامة</a><a href="#bookings" data-view="bookings">الحجوزات</a><a href="#rooms" data-view="rooms">الغرف</a><a href="#guests" data-view="guests">الضيوف</a>
+    <div class="side__foot">
+      <a href="../demo/index.html" data-logout>تسجيل الخروج</a>
+      <a href="../index.html">موقع الفندق ↗</a>
+    </div>
+  </aside>
+  <div class="side__backdrop"></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="burger-dash" type="button" aria-label="القائمة">☰</button>
+      <h1 id="view-title">نظرة عامة</h1>
+      <label class="search"><input type="search" placeholder="ابحث باسم الضيف أو رقم الحجز…" aria-label="بحث"></label>
+      <div class="topbar__user">
+        <span class="avatar" data-user-initial>س</span>
+        <span><b data-user-name>سلمى الجندي</b><small data-user-role>مديرة الحجوزات</small></span>
+      </div>
+    </header>
+    <div class="content" data-shell="admin" style="visibility:hidden">
+
+      <section data-panel="overview">
+        <div class="page-title">
+          <div><h2>صباح الخير، <span data-user-name>—</span></h2><p>الأربعاء ٢ ديسمبر ٢٠٢٦ — ١٨ وصولًا و١٢ مغادرة اليوم</p></div>
+          <div class="toolbar"><button class="btn btn--ghost btn--sm">تصدير قائمة الوصول</button>
+            <button class="btn btn--primary btn--sm" data-open-modal="modal-booking">+ حجز جديد</button></div>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><small>الوصول اليوم</small><b>١٨</b><span class="up">▲ ٤ عن أمس</span></div>
+          <div class="kpi"><small>المغادرة اليوم</small><b>١٢</b><span class="down">▼ ٢ عن أمس</span></div>
+          <div class="kpi"><small>نسبة الإشغال</small><b>٨٦٪</b><span class="up">▲ ٥٪ هذا الأسبوع</span></div>
+          <div class="kpi"><small>متوسط سعر الليلة (ج.م)</small><b>٢٬٦٤٠</b><span class="up">▲ ١٢٠ ج.م</span></div>
+        </div>
+        <div class="two">
+          <div class="panel">
+            <div class="panel__head"><div><h3>وصول اليوم</h3><p>أول سبعة حجوزات — القائمة الكاملة في قسم الحجوزات</p></div>
+              <a class="btn btn--ghost btn--sm" href="#bookings" data-view-link>عرض الكل</a></div>
+            <div class="panel__body"><div class="timeline"><div class="tl"><div class="tl__time">٢ م</div><div><b>هاني شعبان</b><small>غرفة نيلية ٢٠٤ · ٣ ليالٍ</small></div>
+        <span class="tag tag--ok">مؤكد</span></div>
+<div class="tl"><div class="tl__time">٢ م</div><div><b>لينا مسعود</b><small>جناح نيلّي ٥١٢ · ٥ ليالٍ</small></div>
+        <span class="tag tag--ok">مؤكد</span></div>
+<div class="tl"><div class="tl__time">٢ م</div><div><b>عمر فتحي</b><small>جناح عائلي ٣٠٨ · ٢ ليالٍ</small></div>
+        <span class="tag tag--info">وصل</span></div>
+<div class="tl"><div class="tl__time">٢ م</div><div><b>سارة عبد الله</b><small>غرفة حديقة ١١٦ · ١ ليالٍ</small></div>
+        <span class="tag tag--ok">مؤكد</span></div>
+<div class="tl"><div class="tl__time">٢ م</div><div><b>كريم مصطفى</b><small>غرفة نيلية ٢١٠ · ٤ ليالٍ</small></div>
+        <span class="tag tag--warn">لم يصل بعد</span></div>
+<div class="tl"><div class="tl__time">٢ م</div><div><b>نادية سمير</b><small>غرفة حديقة ١٢٤ · ٣ ليالٍ</small></div>
+        <span class="tag tag--ok">مقيم</span></div>
+<div class="tl"><div class="tl__time">٢ م</div><div><b>طارق منير</b><small>الجناح الرئاسي ٧٠١ · ٤ ليالٍ</small></div>
+        <span class="tag tag--ok">مقيم</span></div></div></div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><div><h3>حالة الغرف</h3><p>٦ غرف معروضة من ٤٨</p></div></div>
+            <div class="panel__body"><div class="cards3" style="grid-template-columns:1fr"><div class="mini"><b>١٠١ — غرفة حديقة</b><p><span class="tag tag--bad">مشغولة</span></p></div>
+<div class="mini"><b>١٠٤ — غرفة حديقة</b><p><span class="tag tag--ok">متاحة</span></p></div>
+<div class="mini"><b>١١٦ — غرفة حديقة</b><p><span class="tag tag--warn">تنظيف</span></p></div>
+<div class="mini"><b>١٢٠ — غرفة حديقة</b><p><span class="tag tag--warn">مغادرة</span></p></div>
+<div class="mini"><b>١٢٤ — غرفة حديقة</b><p><span class="tag tag--bad">مشغولة</span></p></div>
+<div class="mini"><b>٢٠٤ — غرفة نيلية</b><p><span class="tag tag--bad">مشغولة</span></p></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="bookings" hidden>
+        <div class="page-title">
+          <div><h2>الحجوزات</h2><p>كل الحجوزات النشطة والملغاة</p></div>
+          <div class="toolbar">
+            <div class="filters"><input type="search" placeholder="ابحث باسم أو رقم حجز…" data-filter="#bookings-table"></div>
+            <button class="btn btn--primary btn--sm" data-open-modal="modal-booking">+ حجز جديد</button>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>الحجوزات</h3><p>١٠ حجوزات معروضة من ٦٤</p></div></div>
+          <div class="panel__body" style="padding:0;overflow-x:auto">
+            <table id="bookings-table">
+              <thead><tr><th>رقم الحجز</th><th>الضيف</th><th>الغرفة</th><th>التواريخ</th><th>الليالي</th><th>الحالة</th><th>المصدر</th></tr></thead>
+              <tbody><tr><td>#MR-4821</td><td><b>هاني شعبان</b></td><td>غرفة نيلية ٢٠٤</td><td>٢ – ٥ ديسمبر</td><td>٣</td><td><span class="tag tag--ok">مؤكد</span></td><td>مباشر</td></tr>
+<tr><td>#MR-4820</td><td><b>لينا مسعود</b></td><td>جناح نيلّي ٥١٢</td><td>٢ – ٧ ديسمبر</td><td>٥</td><td><span class="tag tag--ok">مؤكد</span></td><td>Booking</td></tr>
+<tr><td>#MR-4819</td><td><b>عمر فتحي</b></td><td>جناح عائلي ٣٠٨</td><td>٢ – ٤ ديسمبر</td><td>٢</td><td><span class="tag tag--info">وصل</span></td><td>مباشر</td></tr>
+<tr><td>#MR-4818</td><td><b>سارة عبد الله</b></td><td>غرفة حديقة ١١٦</td><td>٢ – ٣ ديسمبر</td><td>١</td><td><span class="tag tag--ok">مؤكد</span></td><td>Expedia</td></tr>
+<tr><td>#MR-4817</td><td><b>كريم مصطفى</b></td><td>غرفة نيلية ٢١٠</td><td>٢ – ٦ ديسمبر</td><td>٤</td><td><span class="tag tag--warn">لم يصل بعد</span></td><td>مباشر</td></tr>
+<tr><td>#MR-4816</td><td><b>نادية سمير</b></td><td>غرفة حديقة ١٢٤</td><td>١ – ٤ ديسمبر</td><td>٣</td><td><span class="tag tag--ok">مقيم</span></td><td>مباشر</td></tr>
+<tr><td>#MR-4815</td><td><b>طارق منير</b></td><td>الجناح الرئاسي ٧٠١</td><td>١ – ٥ ديسمبر</td><td>٤</td><td><span class="tag tag--ok">مقيم</span></td><td>وكيل</td></tr>
+<tr><td>#MR-4814</td><td><b>إيمان فؤاد</b></td><td>غرفة نيلية ٢١٦</td><td>٣٠ نوفمبر – ٣ ديسمبر</td><td>٣</td><td><span class="tag tag--bad">ملغي</span></td><td>Booking</td></tr>
+<tr><td>#MR-4813</td><td><b>يوسف عادل</b></td><td>غرفة حديقة ١٢٠</td><td>٣٠ نوفمبر – ٢ ديسمبر</td><td>٢</td><td><span class="tag tag--ok">مغادرة اليوم</span></td><td>مباشر</td></tr>
+<tr><td>#MR-4812</td><td><b>هدى مصطفى</b></td><td>جناح نيلّي ٥٠٨</td><td>٢٩ نوفمبر – ٣ ديسمبر</td><td>٤</td><td><span class="tag tag--ok">مقيم</span></td><td>مباشر</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="rooms" hidden>
+        <div class="page-title"><div><h2>الغرف</h2><p>حالة الغرف اليوم — ٤٨ غرفة وجناحًا</p></div></div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>حالة الغرف</h3><p>متاحة ٣ · مشغولة ٦ · تنظيف ١ · صيانة ١ · مغادرة ١</p></div></div>
+          <div class="panel__body"><div class="cards3"><div class="mini"><b>١٠١ — غرفة حديقة</b><p><span class="tag tag--bad">مشغولة</span></p></div>
+<div class="mini"><b>١٠٤ — غرفة حديقة</b><p><span class="tag tag--ok">متاحة</span></p></div>
+<div class="mini"><b>١١٦ — غرفة حديقة</b><p><span class="tag tag--warn">تنظيف</span></p></div>
+<div class="mini"><b>١٢٠ — غرفة حديقة</b><p><span class="tag tag--warn">مغادرة</span></p></div>
+<div class="mini"><b>١٢٤ — غرفة حديقة</b><p><span class="tag tag--bad">مشغولة</span></p></div>
+<div class="mini"><b>٢٠٤ — غرفة نيلية</b><p><span class="tag tag--bad">مشغولة</span></p></div></div></div>
+        </div>
+      </section>
+
+      <section data-panel="guests" hidden>
+        <div class="page-title">
+          <div><h2>الضيوف المقيمون</h2><p>من في الفندق الآن ورصيد كل غرفة</p></div>
+          <div class="filters"><input type="search" placeholder="ابحث باسم الضيف…" data-filter="#guests-table"></div>
+        </div>
+        <div class="panel">
+          <div class="panel__head"><div><h3>الضيوف</h3><p>٥ ضيوف مقيمون الآن</p></div></div>
+          <div class="panel__body" style="padding:0;overflow-x:auto">
+            <table id="guests-table">
+              <thead><tr><th>الضيف</th><th>الغرفة</th><th>الوصول</th><th>المغادرة</th><th>الرصيد</th></tr></thead>
+              <tbody>
+                <tr><td><b>طارق منير</b></td><td>٧٠١</td><td>١ ديسمبر</td><td>٥ ديسمبر</td><td><span class="tag tag--ok">مسدد</span></td></tr>
+                <tr><td><b>هدى مصطفى</b></td><td>٥٠٨</td><td>٢٩ نوفمبر</td><td>٣ ديسمبر</td><td><span class="tag tag--ok">مسدد</span></td></tr>
+                <tr><td><b>نادية سمير</b></td><td>١٢٤</td><td>١ ديسمبر</td><td>٤ ديسمبر</td><td><span class="tag tag--warn">٤٥٠ ج.م متبقية</span></td></tr>
+                <tr><td><b>عمر فتحي</b></td><td>٣٠٨</td><td>٢ ديسمبر</td><td>٤ ديسمبر</td><td><span class="tag tag--ok">مسدد</span></td></tr>
+                <tr><td><b>هاني شعبان</b></td><td>٢٠٤</td><td>٢ ديسمبر</td><td>٥ ديسمبر</td><td><span class="tag tag--warn">٧٥٠ ج.م متبقية</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div class="modal" id="modal-booking">
+        <div class="modal__box">
+          <h3>حجز جديد</h3>
+          <form data-add-booking>
+            <div class="field"><label for="bk-name">اسم الضيف</label><input id="bk-name" name="guest" required></div>
+            <div class="field"><label for="bk-room">الغرفة</label>
+              <select id="bk-room" name="room">
+                <option>غرفة حديقة</option><option>غرفة نيلية</option><option>جناح عائلي</option>
+                <option>جناح نيلّي</option><option>الجناح الرئاسي</option>
+              </select></div>
+            <div class="field"><label for="bk-nights">عدد الليالي</label><input id="bk-nights" name="nights" type="number" min="1" value="2" required></div>
+            <div class="modal__acts">
+              <button class="btn btn--primary btn--sm" type="submit">إضافة الحجز</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-close>إلغاء</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="../assets/js/dash.js"></script>
+</body>
+</html>

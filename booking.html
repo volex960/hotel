@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js");if(/(?:\?|&)anim=off/.test(location.search))document.documentElement.classList.add("no-anim");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>احجز — فندق مِراس النيل</title>
+<meta name="description" content="احجز غرفتك في فندق مِراس النيل بالأقصر مباشرة من الموقع.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="booking.html">
+<a class="sr" href="#main">تخطَّ إلى المحتوى</a>
+<header class="hdr is-solid" data-hdr>
+  <div class="wrap hdr__in">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">م</span>
+      <span><b>فندق مِراس النيل</b><small>MIRAS EL NIL HOTEL</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="القائمة" data-burger>☰</button>
+    <nav class="nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="rooms.html">الغرف والأجنحة</a><a href="experiences.html">التجارب</a><a href="offers.html">العروض</a><a href="booking.html" class="is-on">احجز</a><a href="contact.html">تواصل معنا</a></nav>
+    <a class="btn btn--accent" href="booking.html">احجز الآن</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="sec" style="padding-top:120px">
+  <div class="wrap" style="display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:start">
+    <div class="card" data-reveal>
+      <h1 style="font-size:30px">احجز إقامتك</h1>
+      <p style="color:var(--muted);margin-top:8px">املأ البيانات وسيصلك تأكيد بالتوفر والسعر النهائي في خلال ساعة عمل.</p>
+      <form style="margin-top:22px" data-book-form>
+        <div class="grid2">
+          <div class="field"><label for="bin">تاريخ الوصول</label><input id="bin" name="checkin" type="date" required></div>
+          <div class="field"><label for="bout">تاريخ المغادرة</label><input id="bout" name="checkout" type="date" required></div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="bguests">عدد الضيوف</label>
+            <select id="bguests"><option>ضيف واحد</option><option selected>ضيفان</option><option>٣ ضيوف</option><option>٤ ضيوف</option></select></div>
+          <div class="field"><label for="broom">نوع الغرفة</label><select id="broom"><option>غرفة نيلية — ٢٤٠٠ ج.م / ليلة</option><option>غرفة حديقة — ١٩٠٠ ج.م / ليلة</option><option>جناح نيلّي — ٤٨٠٠ ج.م / ليلة</option><option>جناح عائلي — ٣٦٠٠ ج.م / ليلة</option><option>الجناح الرئاسي — ٩٥٠٠ ج.م / ليلة</option></select></div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="bname">الاسم بالكامل</label><input id="bname" required placeholder="مثال: هاني شعبان"></div>
+          <div class="field"><label for="bphone">الموبايل</label><input id="bphone" type="tel" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+        </div>
+        <div class="field"><label for="bnotes">طلبات خاصة (سرير أطفال، دور عالٍ، نقل من المطار)</label><textarea id="bnotes" rows="3"></textarea></div>
+        <button class="btn btn--primary btn--block" type="submit">إرسال طلب الحجز</button>
+        <div class="note" data-book-note>تم استلام طلبك. في النسخة التجريبية لا يُرسل شيء — في النسخة الكاملة يصل الطلب إلى لوحة الحجوزات.</div>
+      </form>
+    </div>
+    <aside style="display:grid;gap:14px">
+      <div class="card" data-reveal><h3 style="font-size:17px">سياسة الحجز</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px">تأكيد فوري بالتوفر، ودفعة مقدمة ٢٥٪ عند الحجز. الباقي عند الوصول.</p></div>
+      <div class="card" data-reveal><h3 style="font-size:17px">الإلغاء</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px">إلغاء مجاني حتى ٤٨ ساعة قبل الوصول. بعد ذلك تُحسب ليلة واحدة.</p></div>
+      <div class="card" data-reveal><h3 style="font-size:17px">الوصول والمغادرة</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px">الوصول من ٢ م، والمغادرة حتى ١٢ م. تأخير المغادرة حتى ٤ م بـ ٣٠٠ ج.م حسب التوفر.</p></div>
+      <div class="card" data-reveal><h3 style="font-size:17px">تحتاج مساعدة؟</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px">اتصل بالاستقبال على ‎+20 95 234 5678 — متاح ٢٤ ساعة.</p></div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <div class="brand" style="color:#fff;margin-bottom:14px"><span class="brand__mark" aria-hidden="true">م</span>
+          <span><b>فندق مِراس النيل</b><small style="letter-spacing:2.4px">MIRAS EL NIL HOTEL</small></span></div>
+        <p>فندق ٥ نجوم على كورنيش النيل في الأقصر: ٤٨ غرفة وجناحًا، مطعم، مسبح على السطح، وسبا.</p>
+      </div>
+      <div><b>الصفحات</b><a href="index.html">الرئيسية</a><a href="rooms.html">الغرف والأجنحة</a><a href="experiences.html">التجارب</a><a href="offers.html">العروض</a><a href="booking.html">احجز</a><a href="contact.html">تواصل معنا</a></div>
+      <div><b>الغرف</b>
+        <a href="rooms.html">غرفة نيلية</a><a href="rooms.html">غرفة حديقة</a>
+        <a href="rooms.html">جناح نيلّي</a><a href="rooms.html">جناح عائلي</a>
+      </div>
+      <div><b>تواصل</b>
+        <a href="tel:+20952345678">‎+20 95 234 5678</a>
+        <a href="mailto:stay@miraselnil.com">stay@miraselnil.com</a>
+        <a href="contact.html">كورنيش النيل، الأقصر</a>
+      </div>
+    </div>
+    <div class="foot__end">
+      <span>© ٢٠٢٦ فندق مِراس النيل — كل الحقوق محفوظة.</span>
+      <span>قالب VIZORA · نسخة تجريبية للعرض</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
